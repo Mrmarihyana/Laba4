@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: lab4-config
+  namespace: lab4
+data:
+  app-mode: "production"
+  log-level: "info"
+  metrics-port: "9090"

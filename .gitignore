@@ -1,0 +1,105 @@
+# Бинарные файлы и артефакты сборки
+*.o
+*.a
+*.so
+*.ko
+*.exe
+*.out
+*.app
+lab4
+lab4-*.deb
+*.tar.gz
+*.zip
+
+# Директории сборки
+build/
+dist/
+target/
+bin/
+obj/
+*.deb
+
+# Docker
+*.tar
+Dockerfile.bak
+.dockerignore
+docker-entrypoint.bak
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+*.secret.yaml
+!k8s/secret.yaml  # не игнорируем сам файл, только если в нём реальные секреты
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.bak
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.code-workspace
+.project
+.classpath
+.settings/
+*.sublime-*
+
+# Тестовые выводы
+test_output.txt
+test_results/
+*.out
+*.test
+
+# Git
+*.orig
+*.patch
+*.merge
+
+# Minikube и kubectl
+.minikube/
+.kube/
+.kubeconfig
+minikube-*.log
+
+# Python (если используются скрипты)
+__pycache__/
+*.py[cod]
+env/
+venv/
+.env
+.venv
+
+# Редакторские заметки
+notes.txt
+TODO.md
+temp/
+
+# Secrets (никогда не коммитьте реальные секреты!)
+*.pem
+*.key
+*.crt
+.env.secret
+secrets/
+
+# Репорты и документация
+reports/
+*.html
+*.pdf
+*.docx
+!*.md  # но README.md коммитим
+
+# Артефакты CI/CD
+artifacts/
+*.artifacts
+.github/artifacts/
+
+# Логи Docker-контейнеров
+container-logs/
+*.container-log

@@ -1,0 +1,12 @@
+Package: lab2-var11
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Evgeniy <Shy.zhen@yandex.com>
+Description: Программа для варианта 11 лабораторной работы 2
+ Находит наибольший элемент массива K, отсутствующий в массиве L.
+ .
+ Разработано в рамках курса "Технологии распространения, 
+ развертывания и сопровождения ПО".
+Build-Depends: gcc, make
